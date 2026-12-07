@@ -1,12 +1,12 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Alpha · Lớp: L3B · Repo: K5-L3B-Track3-Day21-Alpha-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Nguyễn Năng Thịnh (trưởng nhóm) | 2A202604028 | Phụ trách huấn luyện LoRA và export GGUF | có |
+| 2 | Cao Minh Quang | 2A202603906 | Phụ trách kiểm tra dữ liệu, đánh giá model và tổng hợp báo cáo | có |
+
 
 Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
 
