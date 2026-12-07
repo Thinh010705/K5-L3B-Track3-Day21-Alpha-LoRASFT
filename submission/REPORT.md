@@ -40,7 +40,7 @@ SQL dùng cùng prompt few-shot cho hai bên và có pass^3 tăng từ 0.15 lên
 | n21-Q8_0.gguf | 639.4 | 0.95 |
 | n21-Q4_K_M.gguf | 396.7 | 0.85 |
 
-Cao Minh Quang chạy round-trip bằng llama.cpp build b12977 với CUDA 12.8 trên T4, dùng các GGUF đã export, cùng 20 task tool, k=3, temperature 0.7, batch 16, prompt zero và `enable_thinking=false`.
+Nguyễn Năng Thịnh chạy round-trip bằng llama.cpp build b12977 với CUDA 12.8 trên T4, dùng các GGUF đã export, cùng 20 task tool, k=3, temperature 0.7, batch 16, prompt zero và `enable_thinking=false`.
 `results/export.json` xác nhận `same_task_ids=true` và `template_in_gguf=true`; chỉ số từng bản được đối chiếu với các lượt chấm trong `results/export-*.json`.
 So với HF, f16 và Q8_0 giảm 0.05 điểm pass^3, Q4_K_M giảm 0.15; trong lần đo này Q8_0 có cùng điểm với f16 ở kích thước nhỏ hơn, còn Q4_K_M nhỏ nhất và giảm điểm nhiều nhất.
 
