@@ -1,4 +1,3 @@
-<!-- auto --> (bước 1 tự sinh file này; viết phần nhận xét của bạn ở cuối rồi xoá dòng auto)
 # Mask audit · A-0002 · decision 3/4
 
 Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
@@ -41,4 +40,8 @@ Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
 
 ## Nhận xét của bạn
 
-<!-- 3–5 câu: phần nào bị loại, vì sao tool result không được tính loss, điều gì xảy ra nếu dùng mode "everything". -->
+Ở dòng mẫu A-0002, mode `decision` chỉ tính loss trên 37 trong tổng số 1194 token, gồm lời gọi `assign_vehicle` để gán xe XL-89 cho lô LX-0260 và token kết thúc `<|im_end|>`.
+Luật, yêu cầu của người dùng, các quyết định trước và kết quả tool được giữ làm context để model chọn hành động tiếp theo.
+Kết quả tool phải bị loại khỏi loss vì đó là dữ liệu do môi trường trả về, và huấn luyện model sinh lại phần này có thể khuyến khích model tự bịa observation.
+Mode `everything` tính loss trên cả 1194 token, bao gồm prompt và kết quả tool, nên đưa thêm các phần context vào mục tiêu học.
+Kiểm tra prefix của dòng đã cắt theo quyết định trả về `true`, còn khi render cả trajectory chỉ 1/4 lượt có prefix đúng, cho thấy cần tạo mỗi quyết định thành một dòng để model học tiếp từ cùng dạng prompt sẽ nhận lúc inference.
